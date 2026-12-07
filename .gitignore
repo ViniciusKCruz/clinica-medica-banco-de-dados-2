@@ -1,0 +1,17 @@
+target/
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+*.class
+*.log
+.DS_Store
+*.swp
+.factorypath
+bin/
+
+# Configuracoes locais e credenciais
+.env
+.env.*
+!.env.example
